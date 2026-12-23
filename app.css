@@ -1,0 +1,119 @@
+[data-kit="decimo-terceiro"] {
+  --k: #047857;
+  --k2: #0F766E;
+}
+
+.bench-mode {
+  margin-bottom: 18px;
+}
+
+.bench-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+  gap: 20px;
+  align-items: start;
+}
+
+.form-panel {
+  display: grid;
+  gap: 14px;
+}
+
+.form-panel[hidden] {
+  display: none !important;
+}
+
+.quick-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: -4px;
+}
+
+.quick-btn {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 0 12px;
+  border-radius: 999px;
+  border: 1px solid var(--ct-border, #d8dde3);
+  background: var(--ct-surface-alt, #f6f8fa);
+  color: var(--ct-fg, #182026);
+  font: 600 13.5px/1 var(--ct-font-sans, Inter, system-ui, sans-serif);
+  cursor: pointer;
+  transition: border-color .15s, background .15s, color .15s;
+}
+
+.quick-btn:hover,
+.quick-btn:focus-visible {
+  border-color: var(--k);
+  color: var(--k);
+  outline: none;
+}
+
+.fig-wrap {
+  margin: 14px 0 16px;
+}
+
+.fig-wrap svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.split-cards {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.mini-card {
+  border: 1px solid var(--ct-border, #d8dde3);
+  border-radius: 12px;
+  padding: 12px 14px;
+  background: var(--ct-surface-alt, #f8fafc);
+}
+
+.mini-card span {
+  display: block;
+  font-size: 12.5px;
+  color: var(--ct-muted, #57636e);
+  margin-bottom: 4px;
+}
+
+.mini-card strong {
+  display: block;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--ct-fg, #182026);
+}
+
+.mini-card small {
+  display: block;
+  font-size: 12px;
+  color: var(--ct-muted, #57636e);
+  margin-top: 2px;
+}
+
+.note-box {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--ct-border, #d8dde3);
+  background: var(--ct-surface-alt, #f8fafc);
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--ct-muted, #475569);
+}
+
+@media (max-width: 820px) {
+  .bench-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 520px) {
+  .split-cards {
+    grid-template-columns: 1fr;
+  }
+}
