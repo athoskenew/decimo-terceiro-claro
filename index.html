@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Calculadora de 13º Salário (1ª e 2ª Parcela, Proporcional, INSS e IRRF) | Décimo Terceiro Claro</title>
-  <meta name="description" content="Calcule o 13º salário completo ou proporcional com 1ª e 2ª parcelas, descontos exatos de INSS e IRRF e cálculo automático de avos pela data de admissão.">
+  <title>Calculadora de 13º salário: parcelas e valor líquido</title>
+  <meta name="description" content="Simule o 13º integral ou proporcional, avos e 1ª e 2ª parcelas. Veja descontos estimados e confira o ano de referência das tabelas.">
   <meta name="robots" content="index,follow">
   <link rel="canonical" href="https://ferramentasonline.site/decimo-terceiro/"
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Kit Claro">
-  <meta property="og:title" content="Calculadora de 13º Salário (1ª e 2ª Parcela, Proporcional, INSS e IRRF) | Décimo Terceiro Claro">
-  <meta property="og:description" content="Calcule o 13º salário completo ou proporcional com 1ª e 2ª parcelas, descontos exatos de INSS e IRRF e cálculo automático de avos pela data de admissão.">
+  <meta property="og:title" content="Calculadora de 13º salário: parcelas e valor líquido">
+  <meta property="og:description" content="Simule o 13º integral ou proporcional, avos e 1ª e 2ª parcelas. Veja descontos estimados e confira o ano de referência das tabelas.">
   <meta property="og:url" content="https://ferramentasonline.site/decimo-terceiro/">  <meta name="twitter:title" content="Calculadora de 13º Salário (1ª e 2ª Parcela, Proporcional, INSS e IRRF) | Décimo Terceiro Claro">
   <meta name="twitter:description" content="Calcule o 13º salário completo ou proporcional com 1ª e 2ª parcelas, descontos exatos de INSS e IRRF e cálculo automático de avos pela data de admissão.">>
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#FFFFFF">
@@ -21,7 +21,7 @@
   <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/cetrel/tokens.css?v=2.0.0">
   <link rel="stylesheet" href="/kit.css?v=2.0.0">
-  <link rel="stylesheet" href="/decimo-terceiro/app.css?v=2.0.0">
+  <link rel="stylesheet" href="/decimo-terceiro/app.css?v=2.0.1">
   <script src="/cetrel/cetrel.js?v=2.0.0" defer></script>
   <script src="/kit.js?v=2.0.0" defer></script>
   <script src="/decimo-terceiro/visual.js?v=2.0.0" defer></script>
@@ -46,6 +46,38 @@
   <meta property="og:image:alt" content="Calculadora de 13º Salário (1ª e 2ª Parcela, Proporcional, INSS e IRRF) — ferramenta online gratuita em ferramentasonline.site/decimo-terceiro/">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://ferramentasonline.site/decimo-terceiro/og-cover.png">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Como a calculadora conta o mês de admissão para o 13º?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A regra geral considera um avo quando há pelo menos 15 dias trabalhados no mês. No modo por admissão, o app estima esse critério usando mês e dia informados; não apura data de desligamento, faltas que possam afetar o cálculo nem todas as particularidades do vínculo. Confira o resultado com o RH."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Por que a segunda parcela do 13º costuma ser menor?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nesta simulação, a primeira parcela é metade do valor bruto, sem os descontos mostrados; INSS e IRRF estimados são abatidos no cálculo da segunda parcela. A folha real pode variar conforme remuneração, médias, regras aplicáveis e tabelas do ano."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Os descontos de INSS e IRRF estão atualizados para este ano?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Só use a estimativa depois de conferir o ano de referência exibido na ferramenta: faixas e deduções mudam. Compare o resultado com as tabelas vigentes nos canais oficiais e confirme sempre com o holerite do RH."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#conteudo">Ir para o conteúdo</a>
@@ -172,6 +204,14 @@
         <h3>Regra dos 15 dias no 13º salário</h3>
         <p>Como contar o mês de admissão ou demissão e qual impacto de faltas injustificadas nos avos.</p>
       </a>
+    </div>
+  </section>
+  <section class="sec kc-faq-sec no-print" id="faq" aria-labelledby="faq-t">
+    <h2 id="faq-t">Perguntas frequentes</h2>
+    <div class="kc-faq">
+      <details><summary>Como a calculadora conta o mês de admissão para o 13º?</summary><p>A regra geral considera um avo quando há pelo menos 15 dias trabalhados no mês. No modo por admissão, o app estima esse critério usando mês e dia informados; não apura data de desligamento, faltas que possam afetar o cálculo nem todas as particularidades do vínculo. Confira o resultado com o RH.</p></details>
+      <details><summary>Por que a segunda parcela do 13º costuma ser menor?</summary><p>Nesta simulação, a primeira parcela é metade do valor bruto, sem os descontos mostrados; INSS e IRRF estimados são abatidos no cálculo da segunda parcela. A folha real pode variar conforme remuneração, médias, regras aplicáveis e tabelas do ano.</p></details>
+      <details><summary>Os descontos de INSS e IRRF estão atualizados para este ano?</summary><p>Só use a estimativa depois de conferir o ano de referência exibido na ferramenta: faixas e deduções mudam. Compare o resultado com as tabelas vigentes nos canais oficiais e confirme sempre com o holerite do RH.</p></details>
     </div>
   </section>
 </main>

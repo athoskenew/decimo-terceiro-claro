@@ -117,3 +117,15 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+/* FAQ Cetrel Onda 3 (R88) */
+.kc-faq-sec { margin-top: 40px; }
+.kc-faq-sec h2 { font-size: clamp(1.3rem, 1.1rem + .7vw, 1.65rem); margin: 0 0 16px; }
+.kc-faq { display: grid; gap: 10px; }
+.kc-faq details { border: 1px solid var(--ct-border, #e2e8f0); border-radius: 14px; background: var(--ct-surface, #fff); padding: 0 18px; }
+.kc-faq summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 52px; padding: 12px 0; font-weight: 600; font-size: 16px; line-height: 1.4; color: var(--ct-fg, #0f172a); }
+.kc-faq summary::-webkit-details-marker { display: none; }
+.kc-faq summary::after { content: "+"; flex: none; font-size: 20px; font-weight: 500; color: var(--k, var(--ct-accent, #1c3a63)); line-height: 1; }
+.kc-faq details[open] summary::after { content: "−"; }
+.kc-faq p { margin: 0 0 16px; color: var(--ct-fg-body, #334155); font-size: 15px; line-height: 1.6; }
